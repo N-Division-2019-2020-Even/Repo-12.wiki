@@ -103,6 +103,14 @@ a simple "proof of concept" vertical plotter out made usinng two stepper motors,
 It uses an Android phone to capture images and process them, and a simple Arduino-powered delta robot wielding a brushpen to sketch them.
 
 •	CNC pen holder
+
+
+![](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/Picture10.png)
+
+
+
+
+
  
 This can bs used as a good concept for making circular figures
 
