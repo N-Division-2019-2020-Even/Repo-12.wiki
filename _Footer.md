@@ -55,6 +55,8 @@ At least two should be 6", the rest can be 3".
 
 3.one Caster 5/8" bearing
 Bearings are used to rotating the drawing pencil
+![](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/Picture1.png)
+
 
 4.one Micro servo
 Tiny little servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds you're used to but smaller
