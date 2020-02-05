@@ -81,6 +81,11 @@ Images of drawing bot
 ![](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/Picture4.png)
 
 
+![](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/Picture5.png)
+
+
+
+
 
 
 7.	Drawing bot observations
