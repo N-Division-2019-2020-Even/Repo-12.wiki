@@ -86,7 +86,15 @@ Images of drawing bot
 •	scribble bot
 
 This machine uses a vibrating or offset motor to move around in unpredictable ways.
-•	Arduino vertical plotter                                                    
+•	Arduino vertical plotter
+
+
+
+![](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/Picture5.png)
+
+
+
+                                                    
  
 a simple "proof of concept" vertical plotter out made usinng two stepper motors, and an Arduino
 
