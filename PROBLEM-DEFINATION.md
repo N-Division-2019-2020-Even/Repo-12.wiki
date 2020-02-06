@@ -13,6 +13,7 @@
 | |                               |*It should be movable. |Objective|   
 |10|How much year do you want it to work?|Around 3 to 4 years|Constraint|
 |11|Do you want machine to be able to use different colours?|Yes|Function|
+|12|Do you want any finishing notification?|yes|Function.|
 
 ## Objectives.
 |SI.NO|Objectives|
