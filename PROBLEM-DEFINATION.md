@@ -14,3 +14,14 @@
 |10|How much year do you want it to work?|Around 3 to 4 years|Constraint|
 |11|Do you want machine to be able to use different colours?|Yes|Function|
 
+## Objectives.
+|SI.NO|Objectives|
+|-|-|
+|1|The machine should be able to draw simple art forms.|
+|2|Tiles must rotate.|
+|3|Marker must be movable.|
+|4|Machine should be user friendly.|
+|5|Machine must be portable.|
+  
+
+
