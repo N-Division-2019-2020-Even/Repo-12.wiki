@@ -28,4 +28,14 @@
    movable.Machine should be user friendly and it should be portable. 
   
 
+## Constraints.
+|SI.NO|Constraints|
+|-|-|
+|1|Machine should draw on 1sqft tiles.|
+|2|It should cost around Rs.2000 to 4000.|
+|3|Machine product should be finish within 2 months.|
+|4|Machine weights around 1.5kg.|
+|5|Size of the bot should around 2cubic.ft.|
+|6|Machine life span should be around 3 to 4 years.|
+ 
 
