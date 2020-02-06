@@ -22,6 +22,10 @@
 |3|Marker must be movable.|
 |4|Machine should be user friendly.|
 |5|Machine must be portable.|
+
+## Problem definition version 1.1
+   The drawing bot machine should be able to draw simple art forms on tiles.The tiles must be rotating and marker must be 
+   movable.Machine should be user friendly and it should be portable. 
   
 
 
