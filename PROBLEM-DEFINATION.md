@@ -53,3 +53,22 @@
 |3|Machine should draw simple letters.|
 |4|Machine should draw movable.|
 |5|Alert the finished diagram with beep sound.|
+
+
+## Problem definition version 1.3
+     The drawing bot machine should be able to draw simple art forms on tiles.The tiles must be rotating and marker must 
+     be movable.Machine should be user friendly and it should be portable. 
+     The machine should draw on 1 sqft tiles.It costs around 2000 to 4000 rupees. machine should be completed within 2 
+     months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine life span must be 3 to 4 years.
+    And it must leave some space for every diagram,colour the art forms,draw simple letters,movable and ther must be a 
+    beep sound to alert that the atr is finished.
+
+
+
+# PROBLEM DEFINITION.
+     The drawing bot machine should be able to draw simple art forms on tiles.The tiles must be rotating and marker must 
+     be movable.Machine should be user friendly and it should be portable. 
+     The machine should draw on 1 sqft tiles.It costs around 2000 to 4000 rupees. machine should be completed within 2 
+     months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine life span must be 3 to 4 years.
+     And it must leave some space for every diagram,colour the art forms,draw simple letters,movable and ther must be a 
+     beep sound to alert that the atr is finished.
