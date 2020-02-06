@@ -44,4 +44,11 @@
      The machine should draw on 1 sqft tiles.It costs around 2000 to 4000 rupees. machine should be completed within 2 
      months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine life span must be 3 to 4 years.
  
-
+## Functions.
+|SI.NO|Functions|
+|-|-|
+|1|It must leave some space for every diagram.|
+|2|It should colour the art  forms.|
+|3|Machine should draw simple letters.|
+|4|Machine should draw movable.|
+|5|Alert the finished diagram with beep sound.|
