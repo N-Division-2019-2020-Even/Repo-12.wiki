@@ -1,42 +1,37 @@
-|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
-|-------------|----------|----------|---------|----------|
-|Art form|Datum|+|-|++|
-|Portability|Datum|--|+|+|
-|Standard parts|Datum|+|--|+|
-|Ease of use|Datum|-|0|+|
-|Cost|Datum|--|+|++|
-|+Score|     |     |     |       |
-|-Score|      |      |       |    |
-|Total|       |       |       |     |
+|Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+|-------------|-|----------|----------|---------|----------|
+|Art form|9|Datum|+|-|++|
+|Portability|7|Datum|--|+|++|
+|Standard parts|6|Datum|+|--|-|
+|Ease of use|4|Datum|-|0|+|
+|Cost|3|Datum|--|+|+|
+|+Score||     |  15   |  10   |     39  |
+|-Score||      |   24   |  21     |  6  |
+|Total||     0  |   -9    |    -11   |    33 |
 
 Justification
 
 |Concepts|Objectives|Score given|Justification|
 |----------|------------|-----|---------------------|
-|Concept 1|Art form|        |                       |
-|          |Portability|       |                     |
-|           |Standard parts|        |                  |
-|           |Ease of use|         |                    |
-|           |Cost|      |                |
-|Concept 2|Art form|        |                       |
-|          |Portability|       |                     |
-|           |Standard parts|        |                  |
-|           |Ease of use|         |                    |
-|           |Cost|      |                |
-|Concept 3|Art form|        |                       |
-|          |Portability|       |                     |
-|           |Standard parts|        |                  |
-|           |Ease of use|         |                    |
-|           |Cost|      |                |
-|Concept 3|Art form|        |                       |
-|          |Portability|       |                     |
-|           |Standard parts|        |                  |
-|           |Ease of use|         |                    |
-|           |Cost|      |                |
-|Concept 4|Art form|        |                       |
-|          |Portability|       |                     |
-|           |Standard parts|        |                  |
-|           |Ease of use|         |                    |
+|Concept 1|Art form|        |  capable of drawing simple diagrams |
+|          |Portability|       |    easy to move beacause of wheels|
+|           |Standard parts|        | stepper motar, power bank,bluetooth etc. these are the standerd parts|                 |
+|           |Ease of use|         |  since standard parts are used ,it is easy handle |
+|           |Cost|      | since all material cost is expensive so it costs high amount  |
+|Concept 2|Art form|    9    | since length and width is more big size diagram also can draw   |
+|          |Portability|   -14    | since machine is big in size and which has more weight ,it may difficult to transport|                    |
+|           |Standard parts|   6     |contains more standard parts |
+|           |Ease of use|     -4    |   since configaration is more in this model it is difficult to use   |
+|           |Cost|    -6  |   required materials are expensive,machine cost is costly  |
+|Concept 3|Art form|        |   capable of drawing simple circles,lines                      |
+|          |Portability|       |easy  to carry but little difficult to transfer beacause of heavy weight    |               |
+|           |Standard parts|        | ac mortar,dc gear motor,stepper motor,ect. are some of the standard parts  |               |
+|           |Ease of use|         | it is easy to handle |
+|           |Cost|      | it costs more money    |
+|Concept 4|Art form|        | |
+|          |Portability|       | |                    
+|           |Standard parts|        |                |
+|           |Ease of use|         |                     |
 |           |Cost|      |                |
 
 
