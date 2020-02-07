@@ -14,7 +14,7 @@
 |8|What should be the size of the bot?|Around 2 cubic.ft|Constraint|
 |9|What more features do you want?|*It must be user friendly.|Objective|
 | |                               |*It should be portable.|Objective| 
-|10|How much year do you want it to work?|Around 3 to 4 years|Constraint|
+|10|what must be time taken by the machine to draw the art forms?|machine should draw the diagrams within 2 minutes|Constraint|
 |11|Do you want machine to be able to use different color?|Yes|Function|
 |12|Do you want any finishing notification?|yes|Function.|
 |13|what more features do you need for machine|it must be easy to use|objective|
@@ -39,7 +39,7 @@
 |3|Machine product should be finish within 2 months.|
 |4|Machine weights around 1.5 kg.|
 |5|Size of the bot should around 2 cubic.ft.|
-|6|Machine life span should be around 3 months.|
+|6|Machine should draw the art forms within 2 minutes.|
 
 ## Problem definition version 1.2
      The drawing machine should be able to draw simple art forms on tiles.The machine should use standard parts and it 
@@ -52,7 +52,7 @@
 |SI.NO|Functions|
 |-|-|
 |1|It must leave some space for every diagram.|
-|2|Marker must movable.|
+|2|Marker must move on tile.|
 |3|Tiles must rotate.|
 |4|Machine should draw simple art forms.|
 |5|Alert the finished diagram with beep sound.|
