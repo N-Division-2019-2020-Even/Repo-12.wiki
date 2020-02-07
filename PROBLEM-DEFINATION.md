@@ -28,7 +28,7 @@
 |5|Machine must be portable.|
 
 ## Problem definition version 1.1
-   The drawing bot machine should be able to draw simple art forms on tiles.Must use of standered parts and it is user friendly and it must be easy to handle.Machine should be user friendly and it should be portable. 
+   The drawing machine should be able to draw simple art forms on tiles. It must use of standerd parts and it must be  user friendly and it must be easy to handle.Machine should be portable. 
   
 
 ## Constraints.
@@ -42,9 +42,11 @@
 |6|Machine life span should be around 3 to 4 years.|
 
 ## Problem definition version 1.2
-     The drawing bot machine should be able to draw simple art forms on tiles.The machine should use standered parts and it must be user friendly and it must easy to handle.Machine should be user friendly and it should be portable. 
+     The drawing machine should be able to draw simple art forms on tiles.The machine should use standered parts and it 
+     must be user friendly and it must easy to handle.Machine should be portable. 
      The machine should draw on 1 sqft tiles.It costs around 2000 to 4000 rupees. machine should be completed within 2 
-     months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine life span must be 3 to 4 years.
+     months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine should complete the drwing of 
+     art forms within 2 minutes.
  
 ## Functions.
 |SI.NO|Functions|
@@ -57,18 +59,17 @@
 
 
 ## Problem definition version 1.3
-     The drawing bot machine should be able to draw simple art forms on tiles.The machine should use standered parts and it must be user friendly and it must easy to handle.Machine should be user friendly and it should be portable. 
+     The drawing bot machine should be able to draw simple art forms on tiles.The machine should use standered parts and it must be user friendly and it must easy to handle.Machine should be portable. 
      The machine should draw on 1 sqft tiles.It costs around 2000 to 4000 rupees. machine should be completed within 2 
-     months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine life span must be 3 to 4 years.
-    And it must leave some space for every diagram,colour the art forms,tiles must rotate and marker must movable
-    beep sound to alert that the atr is finished.
-
+     months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine should drawing within 2 minutes.
+     And it must leave some space for every diagram,,tiles must rotate and marker which was holding by machine must movable.Notification for completion of drawing of art forms is sensed by beep sound
 
 
 # PROBLEM DEFINITION.
      The drawing machine should be able to draw simple art forms on tiles.It must be user friendly and must use the 
-     standerd parts and it should be easy to use. 
+     standerd parts and it should be easy to use.Machine should be portable.
      The machine should draw on 1 sqft tiles.It costs around 2000 to 4000 rupees. Machine should be completed within 2 
-     months.Machine weights should be around 1.5kg.The machine should around 2 cubic.ft and machine should draw the art forms within 2 min .
-     And it must draw the art forms,tiles must be rotate and marker should movable and there must be a 
-     beep sound to alert that the art is finished.
+     months.Machine weights should be around 1.5kg.The machine should around 2 cubic.ft and machine should draw the art 
+     forms within 2 min .
+     And it must draw the simple art forms,tiles must be rotatable and the marker which was holding by machine should 
+     movable on tiles and notification for complition of art forms is sensed by beep sound.
