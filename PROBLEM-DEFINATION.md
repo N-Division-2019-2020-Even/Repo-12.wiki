@@ -39,7 +39,7 @@
 |3|Machine product should be finish within 2 months.|
 |4|Machine weights around 1.5kg.|
 |5|Size of the bot should around 2cubic.ft.|
-|6|Machine life span should be around 3 to 4 years.|
+|6|Machine life span should be around 3 months.|
 
 ## Problem definition version 1.2
      The drawing machine should be able to draw simple art forms on tiles.The machine should use standered parts and it 
