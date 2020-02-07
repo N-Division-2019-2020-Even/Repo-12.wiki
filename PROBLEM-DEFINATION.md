@@ -1,3 +1,7 @@
+#  NEED STATEMENT
+## There is need for machine that can draw different art forms and different substrates of various shapes
+
+
 |SI.NO|Questions|Answers|Category|
 |-|-|-|-|
 |1|What is the aim for building this machine?|The machine should able to draw simple art forms|Objective|
