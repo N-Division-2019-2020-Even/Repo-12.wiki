@@ -42,7 +42,8 @@ Justification
 ![concept design 1](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/drawing.jpg)
 
 
-
+# Concept 2
+![concept design 2](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/d2.jpg)
 
 
 
