@@ -66,8 +66,9 @@
 
 
 # PROBLEM DEFINITION.
-     The drawing bot machine should be able to draw simple art forms on tiles.It must be user friendly and must use the standered parts and it easy to use. 
+     The drawing bot machine should be able to draw simple art forms on tiles.It must be user friendly and must use the 
+     standered parts and it easy to use. 
      The machine should draw on 1 sqft tiles.It costs around 2000 to 4000 rupees. machine should be completed within 2 
      months.Machine weights around 1.5kg.The machine should around 2 cubic.ft and machine life span must be 3 to 4 years.
-     And it must draw the art forms,tiles must be rotate and marker should movable and ther must be a 
+     And it must draw the art forms,tiles must be rotate and marker should movable and there must be a 
      beep sound to alert that the art is finished.
