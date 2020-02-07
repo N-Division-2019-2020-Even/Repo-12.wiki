@@ -10,11 +10,14 @@
 |Total||     0  |   -9    |    -11   |    33 |
 
 Justification
-
+## ## 
 |Concepts|Objectives|Score given|Justification|
 |----------|------------|-----|---------------------|
 |Concept 1|Art form|        |  capable of drawing simple diagrams |
 |          |Portability|       |    easy to move beacause of wheels|
+
+
+
 |           |Standard parts|        | stepper motar, power bank,bluetooth etc. these are the standerd parts|                 |
 |           |Ease of use|         |  since standard parts are used ,it is easy handle |
 |           |Cost|      | since all material cost is expensive so it costs high amount  |
@@ -34,7 +37,9 @@ Justification
 |           |Ease of use|         | usage is a bit tricky because of the rotating tile   |
 |           |Cost|      |  it may be a bit hard to make since most of the parts used are custom made and hence making the machine may prove to be a bit costly|              |
 
-
+## Concept generation
+# Concept 1
+![concept design 1](https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/drawing.jpg)
 
 
 
