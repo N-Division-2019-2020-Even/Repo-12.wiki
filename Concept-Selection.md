@@ -5,3 +5,4 @@
 |2|Leave some space after every diagram|7|
 |3|Portability|6|
 |4|Ease of use|4|
+|5|cost|3|
