@@ -1,9 +1,3 @@
-|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|-------------|-----------|--------|-----------|--------------|
-|Holding of pen|Gear and link|     
-|Movement of drawing bot|Wheels|
-|Movement of tiles|Tile|
-|Bottom holding of drawing bot|plywood|
-|Speed controlling|stepper motor|
+https://github.com/N-Division-2019-2020-Even/Repo-12/blob/master/48fa6330-202f-4fde-b180-05661e53ecd0.jpg
 
 
