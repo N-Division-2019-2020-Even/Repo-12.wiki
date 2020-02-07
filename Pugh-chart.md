@@ -28,11 +28,11 @@ Justification
 |           |Standard parts|        | ac mortar,dc gear motor,stepper motor,ect. are some of the standard parts  |               |
 |           |Ease of use|         | it is easy to handle |
 |           |Cost|      | it costs more money    |
-|Concept 4|Art form|        | |
-|          |Portability|       | |                    
-|           |Standard parts|        |                |
-|           |Ease of use|         |                     |
-|           |Cost|      |                |
+|Concept 4|Art form|        |capable of drawing simple diagrams |
+|          |Portability|       |easy to carry but delicate design makes it vulnerable |                    
+|           |Standard parts|        | most of the parts are custom made,only fewer parts are readily available   |
+|           |Ease of use|         | usage is a bit tricky because of the rotating tile   |
+|           |Cost|      |  it may be a bit hard to make since most of the parts used are custom made and hence making the machine may prove to be a bit costly|              |
 
 
 
