@@ -53,9 +53,11 @@
 |-|-|
 |1|It must leave some space for every diagram.|
 |2|Marker must move on tile.|
-|3|Tiles must rotate.|
+|3|Tiles must rotate with the help of belt drive.|
 |4|Machine should draw simple art forms.|
 |5|Alert the finished diagram with beep sound.|
+|6|Holding different kinds of pen.|
+
 
 
 ## Problem definition version 1.3
