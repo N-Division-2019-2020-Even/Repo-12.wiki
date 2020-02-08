@@ -1,5 +1,5 @@
 |Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
-|-------------|-|----------|----------|---------|----------|
+|-|-|-|-|-|-|
 |Art form|9|Datum|+|-|++|
 |Portability|7|Datum|--|+|++|
 |Standard parts|6|Datum|+|--|-|
