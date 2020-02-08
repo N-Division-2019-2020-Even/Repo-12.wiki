@@ -44,7 +44,7 @@
 ## Problem definition version 1.2
      The drawing machine should be able to draw simple art forms on tiles.The machine should use standard parts and it 
      must be user friendly and it must easy to handle.Machine should be portable. 
-     The machine should draw on 1 square ft tiles.It costs around 2000 to 4000 rupees. machine should be completed within  
+     The machine should draw on 1 square ft tiles.It costs around 2000 to 4000 rupees. machine should be completed within 15 mins  
 2 
      months.Machine weights around 1.5 kg. The machine should around 2 cubic.ft and machine should complete the drwing of 
      art forms within 15 minutes.
