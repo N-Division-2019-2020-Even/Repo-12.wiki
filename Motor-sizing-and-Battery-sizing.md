@@ -8,7 +8,7 @@ Number of steps/revolution=360/1.8=200
 
 Speed of stepper motor=15 rpm
 
-##Battery sizing
+## Battery sizing
 
 Maximum current drawn by stepper motor=1.68 A
 
