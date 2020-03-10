@@ -18,7 +18,7 @@ Running time=3 Hr
 
 Total current drawn =Current drawn by each motor * No of motors*Running time
 
-I=400*2*3
+I=400 * 2 * 3
 
 I=2400mAH
 I=2.4AH
