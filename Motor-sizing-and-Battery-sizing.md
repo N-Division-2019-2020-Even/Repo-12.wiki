@@ -10,7 +10,7 @@ Speed of stepper motor=15 rpm
 
 ## Battery sizing
 
-Maximum current drawn by stepper motor=1.68 A
+Maximum current drawn by stepper motor=400mA
 
 No of stepper motor used=2
 
@@ -18,6 +18,8 @@ Running time=3 Hr
 
 Total current drawn =Current drawn by each motor * No of motors*Running time
 
-I=1.68*2*3
+I=400*2*3
 
-I=10.08 AH
+I=2400mAH
+I=2.4AH
+So, we must use 5AH battery
