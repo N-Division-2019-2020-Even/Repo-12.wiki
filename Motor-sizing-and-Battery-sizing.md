@@ -22,4 +22,4 @@ I=400 * 2 * 3
 
 I=2400mAH
 I=2.4AH
-So, we must use 5AH battery
+So, we must use 5V battery
