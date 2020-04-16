@@ -30,3 +30,10 @@
 |Material Interaction|   |Connecting rods(5mm, 10cm long) |-|-|-|
 |Data Interaction|The tiles must rotate at certain angle when pen starts moving|    ||-|-|-|
 |Spatial Interaction|    |Degree of freedom is one and other parts are joined without motors||-|-|-|
+
+
+|Base Unit|Holding Unit|Drawing Unit|
+|-|-|-|
+|Material Interaction|Connected with 15*10 cm foam sheat|  ||-|-|-|
+|Data Interaction|  |The tiles must rotate at certain angle when pen starts moving||-|-|-|
+|Spatial Interaction| Degree of freedom is zero and other parts are joined together without motors|  |
