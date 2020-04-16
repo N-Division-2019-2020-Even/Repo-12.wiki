@@ -15,3 +15,11 @@
 |Material Interaction|*| ||-|-|-|
 |Data Interaction| |*||-|-|-|
 |Spatial Interaction|*| |
+
+# Interface performance Specifications
+|Holding unit|Drawing unit|Base unit|
+|-|-|-|
+|Material Interaction|connecting rod (5mm, 10cm long) |Connecting to base part of foam sheet (30 *30) |-|-|-|
+|Data Interaction|    |   ||-|-|-|
+|Spatial Interaction|Degree of freedom is one (for the movement of pen holder and some part are joined without degree of freedom|Parts are joined with zero degree of freedom |
+|-|-|-|
