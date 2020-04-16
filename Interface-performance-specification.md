@@ -23,3 +23,10 @@
 |Data Interaction|    |   ||-|-|-|
 |Spatial Interaction|Degree of freedom is one (for the movement of pen holder and some part are joined without degree of freedom|Parts are joined with zero degree of freedom |
 |-|-|-|
+
+
+|Drawing Unit|Basic Unit|Holding Unit|
+|-|-|-|
+|Material Interaction|   |Connecting rods(5mm, 10cm long) |-|-|-|
+|Data Interaction|The tiles must rotate at certain angle when pen starts moving|    ||-|-|-|
+|Spatial Interaction|    |Degree of freedom is one and other parts are joined without motors||-|-|-|
