@@ -9,3 +9,9 @@
 |Material Interaction| |*||--|--|--|
 |Data Interaction|*| ||-|-|-|
 |Spatial Interaction| |*|
+
+|Drawing unit|Holding unit|Base unit|
+|-|-|-|
+|Material Interaction|*| ||-|-|-|
+|Data Interaction| |*||-|-|-|
+|Spatial Interaction|*| |
